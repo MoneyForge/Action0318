@@ -1,0 +1,7 @@
+name: 'Action0318'
+description: 'A GitHub Action that echoes Demo0318 to the console'
+author: 'MoneyForge'
+
+runs:
+  using: 'node20'
+  main: 'index.js'
